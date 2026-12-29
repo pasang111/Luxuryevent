@@ -296,33 +296,20 @@ h3 {
     color: green;
 }
 
-.sub-contact {
-    height: 50vh;
-    width: 100%;
-    background-image:
-        linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
-        url(contact.jpg);
-    background-position: center;
-    background-size: cover;
-    text-align: center;
-    color: white;
-}
-
-.sub-contact h1 {
-    margin-top: 100px;
-}
 
 .contact-section {
     width: 100%;
+    min-height: 600px;
+    padding: 80px 8%;
     background: rgb(241, 243, 245);
-    padding: 80px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .contact-container {
     width: 100%;
-    max-width: 1200px;
-    min-height: 550px;
-    margin: auto;
+    max-width: 1100px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -331,21 +318,15 @@ h3 {
 
 .contact-left {
     width: 55%;
-    max-width: 600px;
     display: flex;
     flex-direction: column;
-    align-items: stretch;
-    gap: 18px;
-}
-
-.contact-left-title {
-    margin-bottom: 15px;
+    gap: 20px;
 }
 
 .contact-left-title h2 {
     font-size: 45px;
-    font-weight: 600;
     color: #a363aa;
+    font-weight: 600;
 }
 
 .contact-left-title hr {
@@ -358,52 +339,31 @@ h3 {
 }
 
 .contact-fields {
-    width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 15px;
+    width: 100%;
 }
 
 .contact-inputs {
     width: 100%;
     height: 55px;
-    padding: 0 20px;
+    padding: 15px 20px;
     border: 1px solid #ddd;
     border-radius: 10px;
-    outline: none;
     background: white;
-    color: #333;
-    font-size: 15px;
     font-family: 'Outfit', Arial, sans-serif;
-    transition: 0.3s;
+    font-size: 15px;
+    outline: none;
 }
 
 .contact-inputs:focus {
     border-color: #a363aa;
-    box-shadow: 0 0 8px rgba(163, 99, 170, 0.15);
-}
-
-.contact-inputs::placeholder {
-    color: #888;
 }
 
 .contact-left textarea {
-    width: 100%;
-    height: 180px;
-    padding: 18px 20px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    outline: none;
-    background: white;
-    color: #333;
-    font-size: 15px;
-    font-family: 'Outfit', Arial, sans-serif;
+    height: 160px;
     resize: vertical;
-}
-
-.contact-left textarea:focus {
-    border-color: #a363aa;
-    box-shadow: 0 0 8px rgba(163, 99, 170, 0.15);
 }
 
 .contact-left button {
@@ -418,8 +378,6 @@ h3 {
     background: linear-gradient(270deg, #a363aa, #754080);
     color: white;
     font-size: 16px;
-    font-weight: 500;
-    font-family: 'Outfit', Arial, sans-serif;
     cursor: pointer;
     transition: 0.3s;
 }
@@ -437,9 +395,6 @@ h3 {
 
 .contact-right {
     width: 40%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
 .contact-right img {
@@ -448,6 +403,38 @@ h3 {
     height: auto;
     border-radius: 15px;
     object-fit: cover;
+}
+
+@media (max-width: 800px) {
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-left {
+        width: 100%;
+    }
+
+    .contact-right {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .contact-section {
+        padding: 50px 20px;
+    }
+
+    .contact-left-title h2 {
+        font-size: 34px;
+    }
+
+    .contact-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-left button {
+        width: 100%;
+    }
 }
 
 .sub-services h5 {
