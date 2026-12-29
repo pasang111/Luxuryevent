@@ -1,5 +1,7 @@
-
-* {
+```css
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -366,7 +368,7 @@ h3 {
     padding: 15px 20px;
     border: 1px solid #ddd;
     border-radius: 10px;
-    background: white;
+    background: #fff;
     font-family: 'Outfit', Arial, sans-serif;
     font-size: 15px;
     outline: none;
@@ -382,7 +384,7 @@ h3 {
 }
 
 .contact-left button {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
@@ -391,7 +393,7 @@ h3 {
     border: none;
     border-radius: 30px;
     background: linear-gradient(270deg, #a363aa, #754080);
-    color: white;
+    color: #fff;
     font-size: 16px;
     cursor: pointer;
     transition: 0.3s;
@@ -418,38 +420,6 @@ h3 {
     height: auto;
     border-radius: 15px;
     object-fit: cover;
-}
-
-@media (max-width: 800px) {
-    .contact-container {
-        flex-direction: column;
-    }
-
-    .contact-left {
-        width: 100%;
-    }
-
-    .contact-right {
-        display: none;
-    }
-}
-
-@media (max-width: 500px) {
-    .contact-section {
-        padding: 50px 20px;
-    }
-
-    .contact-left-title h2 {
-        font-size: 34px;
-    }
-
-    .contact-fields {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-left button {
-        width: 100%;
-    }
 }
 
 .sub-services h5 {
@@ -642,7 +612,6 @@ h3 {
 }
 
 @media (max-width: 800px) {
-
     .home-page h1 {
         font-size: 35px;
     }
@@ -696,7 +665,6 @@ h3 {
 }
 
 @media (max-width: 500px) {
-
     .home-page h1 {
         font-size: 28px;
     }
@@ -758,6 +726,5 @@ h3 {
         font-size: 20px;
     }
 }
-.contact-section {
-    background: red !important;
-}
+
+```
