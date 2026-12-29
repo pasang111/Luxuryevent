@@ -336,6 +336,7 @@ h3 {
     color: green;
 }
 
+
 /* ==============================
    CONTACT US PAGE
 ============================== */
@@ -358,14 +359,17 @@ h3 {
 
 .contact-container {
     min-height: 100vh;
+    width: 100%;
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
-    gap: 40px;
-    padding: 50px 8%;
+    justify-content: center;
+    gap: 100px;
+    padding: 60px 8%;
 }
 
 .contact-left {
+    width: 50%;
+    max-width: 500px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -373,88 +377,112 @@ h3 {
 }
 
 .contact-left-title {
+    font-size: 40px;
     font-weight: 600;
     color: #a363aa;
-    font-size: 40px;
-    margin-bottom: 5px;
 }
 
 .contact-left-title hr {
-    border: none;
     width: 120px;
     height: 5px;
-    background-color: #a363aa;
+    border: none;
     border-radius: 10px;
-    margin-bottom: 20px;
+    background: #a363aa;
+    margin-top: 10px;
 }
 
 .contact-inputs {
-    width: 400px;
-    height: 50px;
-    border: none;
+    width: 100%;
+    height: 55px;
+    border: 1px solid #ddd;
     outline: none;
     padding: 0 25px;
-    font-weight: 500;
-    color: #666;
-    border-radius: 25px;
+    border-radius: 12px;
     background: white;
+    font-size: 15px;
+    color: #444;
 }
 
-.contact-inputs:focus {
-    border: 2px solid #a363aa;
+.contact-inputs:focus,
+.contact-left textarea:focus {
+    border-color: #a363aa;
 }
 
-.contact-inputs::placeholder {
+.contact-inputs::placeholder,
+.contact-left textarea::placeholder {
     color: #999;
 }
 
 .contact-left textarea {
-    width: 400px;
-    height: 140px;
-    padding: 15px 25px;
-    border: none;
+    width: 100%;
+    height: 160px;
+    padding: 18px 25px;
+    border: 1px solid #ddd;
     outline: none;
-    font-weight: 500;
-    color: #666;
-    border-radius: 20px;
-    resize: vertical;
+    border-radius: 12px;
     background: white;
-}
-
-.contact-left textarea:focus {
-    border: 2px solid #a363aa;
-}
-
-.contact-left textarea::placeholder {
-    color: #999;
+    font-size: 15px;
+    resize: vertical;
 }
 
 .contact-left button {
     display: flex;
     align-items: center;
-    padding: 15px 30px;
-    font-size: 16px;
-    color: white;
-    gap: 10px;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 35px;
     border: none;
-    border-radius: 25px;
-    background: linear-gradient(270deg, #ff994f, red);
+    border-radius: 30px;
+    background: linear-gradient(270deg, #ff994f, #f44336);
+    color: white;
+    font-size: 16px;
     cursor: pointer;
     transition: 0.3s;
 }
 
 .contact-left button:hover {
-    opacity: 0.85;
-    transform: translateY(-2px);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(244, 67, 54, 0.25);
 }
 
 .contact-left button img {
     height: 15px;
 }
 
+.contact-right {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
 .contact-right img {
-    width: 500px;
-    max-width: 100%;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 800px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+        padding: 50px 20px;
+    }
+
+    .contact-left {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .contact-right {
+        display: none;
+    }
+
+    .contact-left-title {
+        font-size: 32px;
+    }
 }
 
 /* ==============================
