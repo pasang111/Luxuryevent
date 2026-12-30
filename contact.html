@@ -1,28 +1,73 @@
-<section class="contact-section">
-    <div class="contact-container">
-        <form action="[https://api.web3forms.com/submit](https://api.web3forms.com/submit)" method="POST" class="contact-left">
-            <div class="contact-left-title">
-                <h2>Get in Touch</h2>
-                <hr>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Luxury Event</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="sub-contact">
+        <nav>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()" aria-label="Close menu"></i>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="blogandnews.html">Blog and News</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact us</a></li>
+                </ul>
             </div>
+            <i class="fa fa-bars" onclick="showMenu()" aria-label="Open menu"></i>
+        </nav>
+        <h1>Contact Us</h1>
+    </section>
 
-            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+    <section class="contact-section">
+        <div class="contact-container">
+            <form action="https://formsubmit.co/snowpasang@gmail.com" method="POST" class="contact-left">
+                <div class="contact-left-title">
+                    <h2>Get in Touch</h2>
+                    <hr>
+                </div>
 
-            <div class="contact-fields">
-                <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required>
-                <input type="email" name="email" placeholder="Your Email" class="contact-inputs" required>
+                <input type="hidden" name="_subject" value="New Luxury Event website inquiry">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+
+                <div class="contact-fields">
+                    <input type="text" name="name" placeholder="Your Name" class="contact-inputs" autocomplete="name" required>
+                    <input type="email" name="email" placeholder="Your Email" class="contact-inputs" autocomplete="email" required>
+                </div>
+
+                <textarea name="message" placeholder="Your Message" class="contact-inputs" required></textarea>
+
+                <button type="submit">
+                    Submit
+                    <img src="assets/images/arrow_icon.png" alt="" aria-hidden="true">
+                </button>
+            </form>
+
+            <div class="contact-right">
+                <img src="assets/images/contact.jpg" alt="Contact Luxury Event">
             </div>
-
-            <textarea name="message" placeholder="Your Message" class="contact-inputs" required></textarea>
-
-            <button type="submit">
-                Submit
-                <img src="arrow_icon.png" alt="Submit arrow">
-            </button>
-        </form>
-
-        <div class="contact-right">
-            <img src="contact.jpg" alt="Contact us">
         </div>
-    </div>
-</section>
+    </section>
+
+    <section class="footer">
+        <h4>Contact Us</h4>
+        <p>Luxury Event is ready to help plan your next unforgettable occasion.</p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+    </section>
+
+    <script src="js/menu.js"></script>
+</body>
+</html>

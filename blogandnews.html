@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="home.css">
-    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>Responsive Blog & News</title>
 </head>
@@ -12,7 +12,7 @@
     <section class="sub-eee">
         <nav>
            <div class="nav-links" id="navLinks">
-            <i class="fa fa-times"></i>
+            <i class="fa fa-times" onclick="hideMenu()" aria-label="Close menu"></i>
                 <ul>
                     <li><a href="home.html"> Home </a></li>
                     <li><a href="blogandnews.html"> Blog and News </a></li>
@@ -21,7 +21,7 @@
                     <li><a href="contact.html"> Contact us </a></li>
                 </ul>
            </div>
-           <i class="fa fa-bars"onclick="sho"></i>
+           <i class="fa fa-bars" onclick="showMenu()" aria-label="Open menu"></i>
         </nav>
         <h1> Blog And News </h1>
     </section>
@@ -35,7 +35,7 @@
         <div class="cards">
             <div class="card">
                 <div class="image-section">
-                    <img src="news.jpg" alt="">
+                    <img src="assets/images/news.jpg" alt="Luxury event award">
                 </div>
                 <div class="content">
                     <h4>Title One</h4>
@@ -48,7 +48,7 @@
                         Title: "10 Tips for Hosting a Luxurious Event: Insights from Luxury Event Experts"
                         
                         In our latest blog post, we're excited to share insider tips and tricks for hosting a truly luxurious event, straight from the experts at Luxury Event. From selecting the perfect venue to creating exquisite décor and ensuring flawless execution, these expert insights will help elevate your next event to an unforgettable experience.</p>
-                        <a href="">Read More</a>    
+                        <a href="contact.html">Read More</a>
                 </div>
                 <div class="posted-date">
                     <p>Posted on January 11, 2022</p>
@@ -56,7 +56,7 @@
             </div>
             <div class="card">
                 <div class="image-section">
-                    <img src="blog.jpg" alt="">
+                    <img src="assets/images/blog.jpg" alt="Luxury event partnership">
                 </div>
                 <div class="content">
                     <h4>Title Two</h4>
@@ -71,7 +71,7 @@
                         Title: "The Art of Luxury Event Branding: Tips for Creating a Memorable Brand Experience"
                         
                         Discover the secrets to crafting a memorable brand experience for your luxury event in our latest blog post. From logo design to color schemes and beyond, learn how to create a cohesive and captivating brand identity that leaves a lasting impression on your guests.</p>
-                        <a href="">Read More</a>    
+                        <a href="contact.html">Read More</a>
                 </div>
                 <div class="posted-date">
                     <p>Posted on DEC 09, 2022</p>
@@ -79,7 +79,7 @@
             </div>
             <div class="card">
                 <div class="image-section">
-                    <img src="blog2.jpg" alt="">
+                    <img src="assets/images/blog2.jpg" alt="Luxury event celebration">
                 </div>
                 <div class="content">
                     <h4>Title Three</h4>
@@ -92,7 +92,7 @@
                         Title: "10 Tips for Hosting a Luxurious Event: Insights from Luxury Event Experts"
                         
                         In our latest blog post, we're excited to share insider tips and tricks for hosting a truly luxurious event, straight from the experts at Luxury Event. From selecting the perfect venue to creating exquisite décor and ensuring flawless execution, these expert insights will help elevate your next event to an unforgettable experience.</p>
-                        <a href="">Read More</a>    
+                        <a href="contact.html">Read More</a>
                 </div>
                 <div class="posted-date">
                     <p>Posted on Aug 1, 2022</p>
@@ -116,6 +116,7 @@
     </div>
        <p>Connected with<i class="fa fa-heart-o"></i>Quick Link</p> 
 </section>
+<script src="js/menu.js"></script>
 
 </body>
 </html>
